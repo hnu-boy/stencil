@@ -1,0 +1,7 @@
+bin/
+src/*.o
+output.png
+data.txt
+check.txt
+verify.exe
+*~
